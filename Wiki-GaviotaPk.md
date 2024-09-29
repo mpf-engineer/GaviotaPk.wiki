@@ -73,26 +73,26 @@ mvn spring-boot:run
 
 # Diagramas GaviotaParking
 ## Diagrama de Contexto
-![](https://github.com/Ascastillo98/dss2023-2024GaviotaPk/blob/b9b84aca2b6bd78b5552c480a970d71e4b7971cf/Diagramas%20GaviotaParking/Diagramas%20C4/Diagrama%20de%20Contexto.png)
+![](https://github.com/mpf-engineer/GaviotaPk/blob/main/Diagramas%20GaviotaParking/Diagramas%20C4/Diagrama%20de%20Contexto.png)
 
 ## Diagrama de Contenedores
-![](https://github.com/Ascastillo98/dss2023-2024GaviotaPk/blob/b9b84aca2b6bd78b5552c480a970d71e4b7971cf/Diagramas%20GaviotaParking/Diagramas%20C4/Diagrama%20de%20Contenedores.png)
+![](https://github.com/mpf-engineer/GaviotaPk/blob/main/Diagramas%20GaviotaParking/Diagramas%20C4/Diagrama%20de%20Contenedores.png)
 
 ## Diagrama de Componentes
-![](https://github.com/Ascastillo98/dss2023-2024GaviotaPk/blob/b9b84aca2b6bd78b5552c480a970d71e4b7971cf/Diagramas%20GaviotaParking/Diagramas%20C4/Diagrama%20de%20Componentes.png)
+![](https://github.com/mpf-engineer/GaviotaPk/blob/main/Diagramas%20GaviotaParking/Diagramas%20C4/Diagrama%20de%20Componentes.png)
 
 ## Diagrama de Clases
-![](https://github.com/Ascastillo98/dss2023-2024GaviotaPk/blob/cf84a9bced0a2f66d8ce7caee24e0b16fcbd7bde/Diagramas%20GaviotaParking/Diagrama%20de%20Clases/Diagrama%20de%20clases%20GaviotaParking.png)
+![](https://github.com/mpf-engineer/GaviotaPk/blob/main/Diagramas%20GaviotaParking/Diagrama%20de%20Clases/Diagrama%20de%20clases%20GaviotaParking.png)
 
 ## Diagramas de Secuencia
 ### Entrar a Parking
-![](https://github.com/Ascastillo98/dss2023-2024GaviotaPk/blob/cf84a9bced0a2f66d8ce7caee24e0b16fcbd7bde/Diagramas%20GaviotaParking/Diagramas%20de%20Secuencia/entradaParking.png)
+![](https://github.com/mpf-engineer/GaviotaPk/blob/main/Diagramas%20GaviotaParking/Diagramas%20de%20Secuencia/entradaParking.png)
 
 ### Salir del Parking
-![](https://github.com/Ascastillo98/dss2023-2024GaviotaPk/blob/cf84a9bced0a2f66d8ce7caee24e0b16fcbd7bde/Diagramas%20GaviotaParking/Diagramas%20de%20Secuencia/salidaParking.png)
+![](https://github.com/mpf-engineer/GaviotaPk/blob/main/Diagramas%20GaviotaParking/Diagramas%20de%20Secuencia/salidaParking.png)
 
 ### Pagar un ticket
-![](https://github.com/Ascastillo98/dss2023-2024GaviotaPk/blob/cf84a9bced0a2f66d8ce7caee24e0b16fcbd7bde/Diagramas%20GaviotaParking/Diagramas%20de%20Secuencia/pagoTicket.png)
+![](https://github.com/mpf-engineer/GaviotaPk/blob/main/Diagramas%20GaviotaParking/Diagramas%20de%20Secuencia/pagoTicket.png)
 
 ### Pagar un abono
-![](https://github.com/Ascastillo98/dss2023-2024GaviotaPk/blob/cf84a9bced0a2f66d8ce7caee24e0b16fcbd7bde/Diagramas%20GaviotaParking/Diagramas%20de%20Secuencia/pagoAbono.png)
+![](https://github.com/mpf-engineer/GaviotaPk/blob/main/Diagramas%20GaviotaParking/Diagramas%20de%20Secuencia/pagoAbono.png)
